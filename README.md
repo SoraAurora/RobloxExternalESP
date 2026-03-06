@@ -1,4 +1,5 @@
 # Sora RBX ESP (C++ / ImGui)
+<img width="1422" height="756" alt="image" src="https://github.com/user-attachments/assets/a8001c4c-1c63-4ad5-9c72-350225dc8fd9" />
 
 C++ rewrite of the Roblox external ESP using ImGui for the overlay and menu.
 
@@ -48,3 +49,4 @@ Or open the folder in Visual Studio and use the CMake integration.
 ## Updating Offsets
 
 When Roblox updates, get new offsets from [dumper.jonah.cool](https://dumper.jonah.cool/offsets.py) and update `src/offsets.hpp`.
+
